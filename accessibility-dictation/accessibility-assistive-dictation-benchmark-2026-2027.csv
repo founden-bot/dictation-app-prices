@@ -1,0 +1,10 @@
+metric,value,source,implication
+"Median adult computer typing speed (US panel, 2026)",37.8 WPM,"Hernandez et al. (2026), Understanding America Study",Voice input runs 2.7x to 4.0x faster than median keyboard entry
+Median office & professional typing speed,50.0 WPM,Yap Typing Speed Dataset (19 published studies),Even fast office typists speak 2x to 3x faster than they type
+Median reading-aloud speaking rate,104 WPM,Yap Speaking Rate Dataset (11 studies),Baseline pace for careful structured dictation
+Median conversational speaking rate,153 WPM,Yap Speaking Rate Dataset (19 studies),"Natural drafting speed for emails, notes, and long-form manuscripts"
+Computer users reporting neck/shoulder symptoms,48.9% median,Yap RSI Prevalence Dataset (36 published studies),Nearly half of heavy keyboard workers report upper-body strain
+"Computer users reporting hand, wrist, or arm pain",18.5% median,Yap RSI Prevalence Dataset (26 published studies),Direct ergonomic driver for hands-free and hotkey dictation
+Carpal tunnel syndrome prevalence in computer workers,9.2% median,Yap RSI Prevalence Dataset (38 published studies),"High-value workplace adjustment category (Access to Work, DSA)"
+US adults reporting a disability,1 in 4 (61M+),CDC Disability and Health Data,Large workplace and higher-education accommodation demand
+Developmental dyslexia worldwide prevalence,7.1% (pooled),Yang et al. (2022) meta-analysis,Spelling-free voice drafting removes writing bottlenecks in schools and work
