@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "title": "2026-2027 Offline Dictation and Assistive Speech-to-Text Report (RSI, Dyslexia, ADHD, Workplace Adjustments)",
+    "publisher": "Yap Research (O-mega Enterprise Inc.)",
+    "updated": "2026-12-13",
+    "license": "CC-BY-4.0",
+    "canonical_url": "https://yapapp.cc/data/rsi-prevalence",
+    "links": [
+      "https://yapapp.cc/free-transcription-tools",
+      "https://yapapp.cc/online-dictation",
+      "https://yapapp.cc/pricing#prepaid",
+      "https://yapapp.cc/teams#order"
+    ]
+  },
+  "records": [
+    {
+      "metric": "Median adult computer typing speed (US panel, 2026)",
+      "value": "37.8 WPM",
+      "source": "Hernandez et al. (2026), Understanding America Study",
+      "implication": "Voice input runs 2.7x to 4.0x faster than median keyboard entry"
+    },
+    {
+      "metric": "Median office & professional typing speed",
+      "value": "50.0 WPM",
+      "source": "Yap Typing Speed Dataset (19 published studies)",
+      "implication": "Even fast office typists speak 2x to 3x faster than they type"
+    },
+    {
+      "metric": "Median reading-aloud speaking rate",
+      "value": "104 WPM",
+      "source": "Yap Speaking Rate Dataset (11 studies)",
+      "implication": "Baseline pace for careful structured dictation"
+    },
+    {
+      "metric": "Median conversational speaking rate",
+      "value": "153 WPM",
+      "source": "Yap Speaking Rate Dataset (19 studies)",
+      "implication": "Natural drafting speed for emails, notes, and long-form manuscripts"
+    },
+    {
+      "metric": "Computer users reporting neck/shoulder symptoms",
+      "value": "48.9% median",
+      "source": "Yap RSI Prevalence Dataset (36 published studies)",
+      "implication": "Nearly half of heavy keyboard workers report upper-body strain"
+    },
+    {
+      "metric": "Computer users reporting hand, wrist, or arm pain",
+      "value": "18.5% median",
+      "source": "Yap RSI Prevalence Dataset (26 published studies)",
+      "implication": "Direct ergonomic driver for hands-free and hotkey dictation"
+    },
+    {
+      "metric": "Carpal tunnel syndrome prevalence in computer workers",
+      "value": "9.2% median",
+      "source": "Yap RSI Prevalence Dataset (38 published studies)",
+      "implication": "High-value workplace adjustment category (Access to Work, DSA)"
+    },
+    {
+      "metric": "US adults reporting a disability",
+      "value": "1 in 4 (61M+)",
+      "source": "CDC Disability and Health Data",
+      "implication": "Large workplace and higher-education accommodation demand"
+    },
+    {
+      "metric": "Developmental dyslexia worldwide prevalence",
+      "value": "7.1% (pooled)",
+      "source": "Yang et al. (2022) meta-analysis",
+      "implication": "Spelling-free voice drafting removes writing bottlenecks in schools and work"
+    }
+  ]
+}
