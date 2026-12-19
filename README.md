@@ -54,3 +54,9 @@ Median monthly price of plans billed monthly, by where speech is recognized:
 ## License
 
 CC BY 4.0. Credit: Yap (2026). Dictation Software Prices: What Each App Costs [Data set]. https://yapapp.cc/data/dictation-app-prices
+
+## Mac & Cross-Platform Dictation Comparisons
+
+- [Best Offline Dictation Apps for 2027](https://yapapp.cc/blog/best-offline-dictation-apps-2027) | [Best Dictation Apps for Mac Developers (2027)](https://yapapp.cc/blog/best-dictation-app-for-mac-developers-2027)
+- [Apple Dictation alternative](https://yapapp.cc/apple-dictation-alternative) | [VoiceInk alternative](https://yapapp.cc/voiceink-alternative) | [Superwhisper alternative](https://yapapp.cc/superwhisper-alternative) | [Wispr Flow alternative](https://yapapp.cc/wispr-flow-alternative) | [MacWhisper alternative](https://yapapp.cc/macwhisper-alternative)
+- Clean Markdown buyer dossiers: [best-dictation-app-for-mac.md](https://yapapp.cc/resources/best-dictation-app-for-mac.md) | [best-dictation-software-for-developers.md](https://yapapp.cc/resources/best-dictation-software-for-developers.md)
