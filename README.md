@@ -58,6 +58,11 @@ Median monthly price of plans billed monthly, by where speech is recognized:
 - "Free" rows are free plans or free apps as their makers describe them; their limits are in the `plan` column and the quote.
 - We make [Yap](https://yapapp.cc), a dictation app that runs on the device; its price is in the data like every other app's.
 
+## Real Product Walkthrough Demos (Apple Silicon Mac)
+
+- **[Watch Demo 1 (57s MP4): Offline Voice Coding, Live Local Browser Transcription & 3-Year Savings Calculator](https://github.com/founden-bot/offline-voice-coding-kit/releases/download/v1.2.0/yap-offline-voice-coding-mac-demo.mp4)**
+- **[Watch Demo 2 (60s MP4): Private Offline Dictation for Writers, Clinicians, HIPAA/GDPR Teams & Zero-Login Stripe Checkout](https://github.com/founden-bot/offline-voice-coding-kit/releases/download/v1.2.0/yap-private-mac-dictation-teams-demo.mp4)**
+
 ## License
 
 CC BY 4.0. Credit: Yap (2026). Dictation Software Prices: What Each App Costs [Data set]. https://yapapp.cc/data/dictation-app-prices
