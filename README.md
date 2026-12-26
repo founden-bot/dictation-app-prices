@@ -6,6 +6,7 @@ Interactive version with every price traced to its source: **[yapapp.cc/data/dic
 
 ## Interactive Tools & Zero-Login Checkout
 
+- **[Sovereign European Privacy Stack (Nextcloud AGPL-3.0 + LibreOffice Writer MIT .oxt)](https://yapapp.cc/nextcloud?utm_source=github&utm_medium=readme&utm_campaign=dictation-app-prices&utm_content=nextcloud):** browser-local Whisper inside self-hosted Nextcloud Files ([Deutsch](https://yapapp.cc/de/nextcloud)) and zero-cloud offline dictation for [LibreOffice Writer](https://yapapp.cc/libreoffice?utm_source=github&utm_medium=readme&utm_campaign=dictation-app-prices&utm_content=libreoffice) ([Deutsch](https://yapapp.cc/de/libreoffice)).
 - **[3-Year Subscription Savings & Speed Calculator](https://yapapp.cc/calculator?utm_source=github&utm_medium=readme&utm_campaign=dictation-app-prices&utm_content=calculator):** compare 3-year total cost across seats against Wispr Flow, Superwhisper, Aqua Voice, and Dragon.
 - **[Free Offline Browser Audio-to-Text Demo](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=dictation-app-prices&utm_content=demo):** test on-device speech recognition in your browser with zero install and zero server upload.
 - **[Role-Specific Local Dictation Playbooks](https://yapapp.cc/playbooks?utm_source=github&utm_medium=readme&utm_campaign=dictation-app-prices&utm_content=playbooks):** verifiable offline setups for clinicians, Claude Code/Cursor developers, and legal teams.
