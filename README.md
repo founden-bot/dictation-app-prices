@@ -4,6 +4,13 @@ What dictation, voice typing and speech-to-text apps cost, each price copied fro
 
 Interactive version with every price traced to its source: **[yapapp.cc/data/dictation-app-prices](https://yapapp.cc/data/dictation-app-prices)**.
 
+## Interactive Tools & Zero-Login Checkout
+
+- **[3-Year Subscription Savings & Speed Calculator](https://yapapp.cc/calculator?utm_source=github&utm_medium=readme&utm_campaign=dictation-app-prices&utm_content=calculator):** compare 3-year total cost across seats against Wispr Flow, Superwhisper, Aqua Voice, and Dragon.
+- **[Free Offline Browser Audio-to-Text Demo](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=dictation-app-prices&utm_content=demo):** test on-device speech recognition in your browser with zero install and zero server upload.
+- **[Role-Specific Local Dictation Playbooks](https://yapapp.cc/playbooks?utm_source=github&utm_medium=readme&utm_campaign=dictation-app-prices&utm_content=playbooks):** verifiable offline setups for clinicians, Claude Code/Cursor developers, and legal teams.
+- **[Own Yap Pro Lifetime ($99 launch through Jan 7, regular $129 once)](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=dictation-app-prices&utm_content=lifetime#prepaid)** or **[Multi-Seat Team Lifetime Packs ($267 for 3 / $395 for 5 / $690 for 10 seats on Stripe)](https://yapapp.cc/teams/lifetime?utm_source=github&utm_medium=readme&utm_campaign=dictation-app-prices&utm_content=teams#order)** (no account required before paying).
+
 ## At a glance
 
 | Price type | Prices |
