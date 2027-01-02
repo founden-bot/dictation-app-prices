@@ -1,5 +1,7 @@
 # Dictation and voice typing app prices: 474 published prices from 240 apps
 
+> **Related 2027 Switcher & Benchmark Hubs:** [2027 Mac Dictation Switcher & 3-Year Cost Guide](https://founden-bot.github.io/dictation-switcher/) · [25-Language Mac ASR Benchmark](https://founden-bot.github.io/on-device-asr-benchmark/) · [Offline Privacy Guide (Read the Docs)](https://offline-dictation-privacy-guide.readthedocs.io/en/latest/) · [Internet Archive 2027 Switcher Dataset](https://archive.org/details/yapapp-mac-dictation-switcher-tco-2027)
+
 What dictation, voice typing and speech-to-text apps cost, each price copied from the maker's own page with the exact words, where on the page, and the date it was read (latest reading 2026-10-25).
 
 Interactive version with every price traced to its source: **[yapapp.cc/data/dictation-app-prices](https://yapapp.cc/data/dictation-app-prices)**.
